@@ -1,0 +1,5 @@
+anthropic>=0.40
+openpyxl>=3.1
+pycel>=1.0b30
+streamlit>=1.45
+pandas>=2.0
